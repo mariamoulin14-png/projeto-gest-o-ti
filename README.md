@@ -3,7 +3,7 @@ Projeto acadêmico de Gestão de TI com propostas de melhoria para empresa fict�
 
 # Plano de Melhoria de TI
 
-## Objerivo
+## Objetivo
 Apresentar melhorias para a infraestrutura 
 
 ## Problemas Identificados
